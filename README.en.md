@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · English
 
+For examples of decisions I’ve made about reporting, automation, training, and visual prototypes, see [the summary of my project conversations](CHAT_SUMMARY.en.md).
+
 I usually discuss requirements in Chinese. I also share screenshots, terminal output, and error messages in their original language. I often start with a concrete example, then refine the details once I can see the result. These notes reflect preferences I’ve expressed while working with AI. For any particular task, follow what I ask for at the time.
 
 ## What I’m working on
